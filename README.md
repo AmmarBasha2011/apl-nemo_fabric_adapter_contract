@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة nemo_fabric_adapter_contract للغة APL
 
 مكتبة nemo_fabric_adapter_contract للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nemo_fabric_adapter_contract`.
